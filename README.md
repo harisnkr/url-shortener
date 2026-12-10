@@ -3,6 +3,8 @@
 url-shortener serves simple URL shortener written in Go. This project aims to provide a convenient way to shorten long
 URLs, making them more manageable and shareable.
 
+> **Status: Abandoned** — A Go learning project from 2023 that is no longer maintained. It remains public as a reference; dependencies were last security-patched in Dec 2026.
+
 ## Features
 
 - Shorten long URLs into easy-to-remember short links using UUIDv4.
